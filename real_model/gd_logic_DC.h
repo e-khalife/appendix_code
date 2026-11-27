@@ -1,6 +1,6 @@
 /* gd_logic_DC.h (include it after the problem constants are defined)
    verification command:
- frama-c -wp -wp-rte -wp-model real -local-tactic -local-tactic-rocq-import Reals,Psatz -wp-timeout 120 -wp-prover alt-ergo,cvc5,z3,coq gd_DC_Q.c -then -report
+ frama-c -wp -wp-rte -wp-model real -local-tactic -local-tactic-rocq-import Reals,Psatz -wp-timeout 120 -wp-prover alt-ergo,cvc5,z3,coq gd_Q_DC.c -then -report
 */
 
 /* why3's real.PowerInt */
