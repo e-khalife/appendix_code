@@ -1,4 +1,4 @@
-/* gd_logic_stop.h (include it after the problem constants are defined)
+/* gd_logic_SD_stop.h (include it after the problem constants are defined)
    verification command:
  frama-c -wp -wp-rte -wp-model real -local-tactic -local-tactic-rocq-import Reals,Psatz -wp-timeout 120 -wp-prover alt-ergo,cvc5,z3,coq gd_Q_SD_stop.c -then -report
 */
