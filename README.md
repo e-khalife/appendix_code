@@ -6,7 +6,7 @@ This repository contains the annotated C programs and the Rocq proofs of the pap
 
 ```text
 rocq/
-  certificate_H2.v   Q - mI and LI - Q are positive definite, i.e., (H2), for the case study
+  certificates_H2.v   Q - mI and LI - Q are positive definite, i.e., (H2), for the case study
   eig_bounds.v       the eigenvalues of Q lie in [m, L] (Remark 1)
   vec_model.v        the axioms vec_of_get and vlin_get hold in a model (Section 4.2.2)
 real_model/
